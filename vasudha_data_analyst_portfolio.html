@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Vasudha Jinka — aspiring Data Analyst. Explore skills, projects and contact details.">
+<title>Vasudha Jinka | Aspiring Data Analyst</title>
+<style>
+:root{--navy:#15345b;--blue:#2563eb;--sky:#eaf2ff;--ink:#17243a;--muted:#617089;--line:#e3eaf4;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:#fff;line-height:1.65}
+a{color:inherit;text-decoration:none}.wrap{width:min(1080px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);z-index:5}
+nav{height:70px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;color:var(--navy);font-size:1.08rem;letter-spacing:-.03em}.brand span{color:var(--blue)}
+.navlinks{display:flex;gap:25px;font-size:.9rem;color:#52627a}.navlinks a:hover{color:var(--blue)}
+.hero{padding:100px 0 85px;background:radial-gradient(circle at 85% 15%,#e7f0ff 0,transparent 30%),linear-gradient(180deg,#f8fbff,#fff)}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--blue);font-weight:700;font-size:.83rem;letter-spacing:.09em;text-transform:uppercase}
+.dot{width:8px;height:8px;border-radius:50%;background:#22a06b;box-shadow:0 0 0 4px #dff6eb}
+h1{font-size:clamp(2.7rem,7vw,5.1rem);line-height:1.06;letter-spacing:-.065em;color:var(--navy);margin:20px 0 18px;max-width:780px}
+h1 span{color:var(--blue)}.lead{font-size:1.15rem;color:var(--muted);max-width:650px;margin:0 0 30px}
+.actions{display:flex;gap:13px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:10px;font-weight:700;font-size:.94rem;border:1px solid var(--blue);transition:.2s}.primary{background:var(--blue);color:white}.primary:hover{background:#174fc2;transform:translateY(-2px)}.secondary{color:var(--blue);background:white}.secondary:hover{background:var(--sky)}
+section{padding:76px 0}.section-kicker{color:var(--blue);font-weight:750;text-transform:uppercase;letter-spacing:.1em;font-size:.76rem}h2{font-size:2rem;letter-spacing:-.04em;color:var(--navy);margin:8px 0 15px}.intro{max-width:690px;color:var(--muted);margin:0}
+.about-grid{display:grid;grid-template-columns:1.4fr .8fr;gap:34px;align-items:start}.info-card,.skill-card,.project-card{border:1px solid var(--line);border-radius:16px;padding:24px;background:#fff;box-shadow:0 10px 35px rgba(21,52,91,.045)}
+.info-card{background:#f7faff}.info-card strong{display:block;color:var(--navy);font-size:1.05rem}.info-card p{margin:5px 0 17px;color:var(--muted);font-size:.94rem}.info-card p:last-child{margin-bottom:0}
+.skills{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin-top:28px}.skill-card{padding:20px}.skill-icon{width:42px;height:42px;display:grid;place-items:center;background:var(--sky);color:var(--blue);border-radius:11px;font-weight:800;margin-bottom:14px}.skill-card h3{margin:0;color:var(--navy);font-size:1rem}.skill-card p{font-size:.86rem;color:var(--muted);margin:5px 0 0}
+.project-card{margin-top:28px;max-width:720px;display:flex;gap:18px;align-items:flex-start}.project-mark{flex:0 0 48px;height:48px;border-radius:13px;background:var(--sky);display:grid;place-items:center;color:var(--blue);font-size:1.3rem}.project-card h3{margin:0 0 5px;color:var(--navy)}.project-card p{margin:0;color:var(--muted)}.tag{display:inline-block;margin-top:13px;background:#f0f5ff;color:#315c9f;border-radius:20px;padding:4px 10px;font-size:.76rem;font-weight:700}
+.education{margin-top:25px;border-left:3px solid #cfe0ff;padding:5px 0 5px 20px}.education h3{margin:0;color:var(--navy)}.education p{margin:4px 0;color:var(--muted)}
+.contact{background:#f6f9ff}.contact-box{display:flex;justify-content:space-between;align-items:center;gap:25px;border:1px solid #dce7f8;background:#fff;border-radius:18px;padding:30px;margin-top:25px}.contact-box p{margin:5px 0;color:var(--muted)}.contact-links{display:flex;gap:12px;flex-wrap:wrap}
+footer{padding:25px 0;color:#718097;font-size:.85rem;border-top:1px solid var(--line)}footer .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:760px){.navlinks{gap:12px;font-size:.8rem}.navlinks a:nth-child(2){display:none}.hero{padding:75px 0 65px}.about-grid{grid-template-columns:1fr}.skills{grid-template-columns:repeat(2,1fr)}.contact-box{align-items:flex-start;flex-direction:column}}
+@media(max-width:420px){.wrap{width:min(100% - 30px,1080px)}.navlinks{gap:9px}.navlinks a{font-size:.75rem}.skills{gap:10px}.skill-card{padding:15px}.project-card{padding:18px}}
+</style>
+</head>
+<body>
+<header><nav class="wrap"><a class="brand" href="#home">Vasudha<span>.</span></a><div class="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></nav></header>
+<main>
+<section class="hero" id="home"><div class="wrap">
+<div class="eyebrow"><span class="dot"></span> Open to learning & opportunities</div>
+<h1>Hello, I'm Vasudha Jinka.<br><span>Aspiring Data Analyst</span></h1>
+<p class="lead">A BTech final-year student building a foundation in data analytics. I’m learning to turn data into clear insights using Excel, SQL, Python and Power BI.</p>
+<div class="actions"><a class="btn primary" href="#projects">Explore my work</a><a class="btn secondary" href="mailto:vasudhajinka@gmail.com">Get in touch</a></div>
+</div></section>
+<section id="about"><div class="wrap"><div class="section-kicker">A little about me</div><h2>Curious about data. Focused on growth.</h2>
+<div class="about-grid"><p class="intro">I’m Vasudha, a BTech student at Sai Rajeswari Institute of Technology. I’m currently developing my data analytics skills and strengthening my understanding of how data can support better decisions. This portfolio will grow as I learn, practise and complete projects.</p>
+<div class="info-card"><strong>Education</strong><p>Sai Rajeswari Institute of Technology<br>BTech · Final year</p><strong>Career interest</strong><p>Data Analytics & Business Intelligence</p></div></div></div></section>
+<section id="skills" style="background:#fbfcff"><div class="wrap"><div class="section-kicker">What I'm learning</div><h2>Technical skills</h2><p class="intro">Tools I’m learning and practising as I work towards becoming a Data Analyst.</p>
+<div class="skills">
+<div class="skill-card"><div class="skill-icon">X</div><h3>Microsoft Excel</h3><p>Data organisation and analysis</p></div>
+<div class="skill-card"><div class="skill-icon">SQL</div><h3>SQL</h3><p>Querying and working with data</p></div>
+<div class="skill-card"><div class="skill-icon">Py</div><h3>Python</h3><p>Programming and data analysis</p></div>
+<div class="skill-card"><div class="skill-icon">▥</div><h3>Power BI</h3><p>Reports and visualisation</p></div>
+</div></div></section>
+<section id="projects"><div class="wrap"><div class="section-kicker">Learning in action</div><h2>Projects</h2><p class="intro">I’m currently building my skills. More hands-on projects and case studies will be added here as I complete them.</p>
+<div class="project-card"><div class="project-mark">✦</div><div><h3>My Data Analytics Learning Journey</h3><p>Currently strengthening the fundamentals of Excel, SQL, Python and Power BI. I’m preparing to apply these skills to practical datasets and create beginner-friendly analysis projects.</p><span class="tag">In progress</span></div></div>
+</div></section>
+<section><div class="wrap"><div class="section-kicker">Education</div><h2>Academic background</h2><div class="education"><h3>Sai Rajeswari Institute of Technology</h3><p>Bachelor of Technology (BTech) · Final year</p></div></div></section>
+<section class="contact" id="contact"><div class="wrap"><div class="section-kicker">Let's connect</div><h2>Have an opportunity or a suggestion?</h2><p class="intro">I’d be happy to connect, learn and hear from you.</p>
+<div class="contact-box"><div><strong style="color:var(--navy);font-size:1.08rem">Vasudha Jinka</strong><p>📧 vasudhajinka@gmail.com</p></div><div class="contact-links"><a class="btn primary" href="mailto:vasudhajinka@gmail.com">Email me</a><a class="btn secondary" href="https://www.linkedin.com/in/vasudha-j-1345773a1/" target="_blank" rel="noopener noreferrer">LinkedIn profile ↗</a></div></div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>© 2026 Vasudha Jinka</span><span>Designed with curiosity and a love for learning.</span></div></footer>
+</body></html>
